@@ -1,12 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.gif" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.gif" />
-  <img src="assets/banner-light.gif" width="100%" alt="Ícaro de Jesus — Researcher · Ecological Data Systems" />
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.gif" />
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.gif" />
+  <img src="banner-light.gif" width="100%" alt="Ícaro de Jesus — Researcher · Ecological Data Systems" />
 </picture>
-
-<sub>📍 São José de Ribamar — Maranhão, Brasil</sub>
 
 <a href="https://github.com/Icharu">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=720&lines=Building+reliable+systems+for+ecological+research;Java+%2B+Spring+Boot+%2B+TypeScript+full-stack;Geospatial+data+%E2%80%94+PostgreSQL+%2F+PostGIS;Trilingual+%E2%80%94+PT+%C2%B7+EN+%C2%B7+FR" alt="typing" />
@@ -36,7 +34,7 @@ My focus is the unglamorous half of research software: **data integrity, observa
 
 I build across the stack, but I'm happiest in the backend and the database layer, where the guarantees live.
 
-<div align="center"><img src="assets/divider.gif" width="100%" alt="" /></div>
+<div align="center"><img src="divider.gif" width="100%" alt="" /></div>
 
 ## 🚀 Projects
 
@@ -97,7 +95,7 @@ I build across the stack, but I'm happiest in the backend and the database layer
 
 `Ollama` · `Llama` · `AnythingLLM` · `Python`
 
-<div align="center"><img src="assets/divider.gif" width="100%" alt="" /></div>
+<div align="center"><img src="divider.gif" width="100%" alt="" /></div>
 
 ## 🔬 Current Focus
 
@@ -157,7 +155,7 @@ I build across the stack, but I'm happiest in the backend and the database layer
 
 <div align="center">
 
-<img src="assets/divider.gif" width="100%" alt="" />
+<img src="divider.gif" width="100%" alt="" />
 
 <sub>Open to research collaborations, internships, and developer roles.</sub>
 
