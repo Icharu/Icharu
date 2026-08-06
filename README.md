@@ -1,85 +1,65 @@
-
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=22c55e&height=4&section=header" width="100%" alt="" />
+<!-- Swap this for your dithered hedge GIF once uploaded:
+     <img src="assets/hedge.gif" width="100%" alt="" /> -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=22c55e&height=4&section=header" width="100%" alt="" />
 
-  <br/>
+# Ícaro de Jesus
 
-  <h1>Ícaro de Jesus</h1>
+**Computer Engineering** &nbsp;•&nbsp; **Scientific Researcher @ UEMA**
 
-  <p>
-    <strong>Computer Engineering</strong>
-    &nbsp;•&nbsp;
-    <strong>Scientific Researcher @ UEMA</strong>
-  </p>
+<sub>📍 São José de Ribamar — Maranhão, Brasil</sub>
 
-  <p>
-    <sub>📍 São José de Ribamar — Maranhão, Brasil</sub>
-  </p>
+<a href="https://github.com/Icharu">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=720&lines=Building+reliable+systems+for+ecological+research;Java+%2B+Spring+Boot+%2B+TypeScript+full-stack;Geospatial+data+%E2%80%94+PostgreSQL+%2F+PostGIS;Trilingual+%E2%80%94+PT+%C2%B7+EN+%C2%B7+FR" alt="typing" />
+</a>
 
-  <a href="https://github.com/Icharu">
-      <a href="https://github.com/Icharu">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=720&lines=Building+reliable+systems+for+ecological+research;Spring+Boot+%2B+TanStack+%2B+TypeScript+full-stack;Trilingual+%E2%80%94+PT+%C2%B7+EN+%C2%B7+FR;Working+at+Reserva+Biol%C3%B3gica+do+Gurupi" alt="typing" />
-  </a>
+<br/><br/>
 
-  <br/><br/>
+<a href="https://www.linkedin.com/in/icarodejesus/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=22c55e" alt="LinkedIn" /></a>
+&nbsp;
+<a href="http://lattes.cnpq.br/9220843520438459"><img src="https://img.shields.io/badge/Lattes-0d1117?style=for-the-badge&logo=googlescholar&logoColor=22c55e" alt="Lattes" /></a>
+&nbsp;
+<a href="https://icarodejesus.com"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=firefoxbrowser&logoColor=22c55e" alt="Portfolio" /></a>
+&nbsp;
+<a href="https://www.instagram.com/aliveicarus/"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=22c55e" alt="Instagram" /></a>
 
-  <p>
-    <a href="https://github.com/Icharu"><img 
-  src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=22c55e" alt="GitHub" /></a>
-    &nbsp;
-    <a href="https://www.linkedin.com/in/icarodejesus/"><img 
-  src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=22c55e" alt="LinkedIn" /></a>
-    &nbsp;
-    <a href="https://www.instagram.com/aliveicarus/"><img 
-  src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=22c55e" alt="Instagram" /></a>
-  </p>
+<img src="https://komarev.com/ghpvc/?username=Icharu&label=Profile+views&color=22c55e&style=flat-square&labelColor=0d1117" alt="views" />
+&nbsp;
+<img src="https://img.shields.io/github/followers/Icharu?label=Followers&style=flat-square&color=22c55e&labelColor=0d1117" alt="followers" />
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=Icharu&label=Profile+views&color=22c55e&style=flat-square&labelColor=0d1117" alt="views" 
-  />
-    &nbsp;
-    <img src="https://img.shields.io/github/followers/Icharu?label=Followers&style=flat-square&color=22c55e&labelColor=0d1117" 
-  alt="followers" />
-  </p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=22c55e&height=2&section=footer" width="100%" alt="" />
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=22c55e&height=2&section=footer" width="100%" alt="" />
-
-  </div>
-
-
----
+</div>
 
 ## 👋 Introduction
 
-Howdy! I am a **Computer Engineering student** from **São José de Ribamar, Maranhão, Brazil**, fluent in **Portuguese**, **English**, and **French** — always eager to find new strategic points to build scalable, consistent, and reliable applications.
+I'm a **Computer Engineering student** and **scientific researcher at UEMA** (Universidade Estadual do Maranhão), working where software engineering meets environmental science.
 
-My passion for web development and systems became clear after joining college, where I also took on a role as a **scientific researcher at UEMA** (Universidade Estadual do Maranhão).
+My focus is the unglamorous half of research software: **data integrity, observation provenance, and systems that stay correct as datasets grow.** Most of my work lands on ecological and biodiversity data — including contributions to platforms supporting the **Reserva Biológica do Gurupi**, the only biological reserve in northeastern Brazil.
 
-Today, I am actively developing systems for **ecological research** at the **Reserva Biológica do Gurupi** — the only biological reserve in northeastern Brazil — applying software engineering to support the integrity and consistency of environmental data.
+I build across the stack, but I'm happiest in the backend and the database layer, where the guarantees live.
 
-Interested in any of my projects? Check below for more info!
+## 🚀 Projects
 
----
+### 🔬 LAPS — Signal Acquisition & Processing Laboratory
 
-## 🚀 Featured Project — LAPS
-
-> Full-stack platform for the **Laboratório de Aquisição e Processamento de Sinais** at UEMA. Public site, researcher network visualization, manager dashboard, and member portal — all backed by a single Spring Boot API.
+> Full-stack platform for UEMA's **Laboratório de Aquisição e Processamento de Sinais**: public site, researcher network visualization, manager dashboard, and member portal — all backed by a single Spring Boot API.
 
 <table>
-  <tr>
-    <td valign="top" width="50%">
+<tr>
+<td valign="top" width="52%">
 
 **🧩 Highlights**
-- 🎨 Interactive **researcher constellation** on `/team` — seeded-random anchors, draggable nodes with spring-back, pan + cursor-anchored zoom, tier-cascade hover (head ↔ doctorate ↔ master ↔ undergrad)
-- 🌐 **Tri-lingual public site** (PT / EN / FR) with live-switching i18n via `useSyncExternalStore` — no page reloads
-- 🤖 **Auto-translation pipeline** — managers write Portuguese bios; backend fills EN/FR through the MyMemory API on save
-- 🔐 **JWT-cookie auth** (`SameSite=Lax`, HttpOnly), with MANAGER-gated `/admin/**` endpoints and an audit log on every mutation
-- 📷 **Photo-upload pipeline** — multipart endpoint, UUID-named files served from `/uploads/**`, path-traversal-safe
-- 🔍 **Searchable researcher picker** — deps-free weighted-score matcher (word-prefix + substring + initials + slug + email) over the live roster
+- 🎨 Interactive **researcher constellation** — seeded-random anchors, draggable nodes with spring-back, pan + cursor-anchored zoom, tier-cascade hover (head ↔ doctorate ↔ master ↔ undergrad)
+- 🌐 **Tri-lingual public site** (PT / EN / FR), live-switching i18n via `useSyncExternalStore` — no reloads
+- 🤖 **Auto-translation pipeline** — managers write Portuguese bios; the backend fills EN/FR on save
+- 🔐 **JWT-cookie auth** (`SameSite=Lax`, HttpOnly), MANAGER-gated `/admin/**`, audit log on every mutation
+- 📷 **Photo-upload pipeline** — multipart endpoint, UUID-named files, path-traversal-safe
+- 🔍 **Searchable researcher picker** — dependency-free weighted matcher (word-prefix + substring + initials + slug + email)
 
 </td>
-<td valign="top" width="50%">
+<td valign="top" width="48%">
 
 **🛠️ Stack**
 
@@ -87,114 +67,98 @@ Interested in any of my projects? Check below for more info!
 |---|---|
 | Backend | Java 21 · Spring Boot 3.4 · Spring Security · JPA · Flyway |
 | Database | MySQL 8 |
-| Frontend | React 18 · TanStack Start · TanStack Router · TanStack Query · TypeScript · Vite |
-| Visuals | framer-motion · Canvas2D (Langevin dynamics for the hero) · SVG (constellation) |
-| Tooling | Maven · Bun · Cloudflare Workers · TailwindCSS · shadcn/ui |
+| Frontend | React 18 · TanStack Start / Router / Query · TypeScript · Vite |
+| Visuals | framer-motion · Canvas2D (Langevin dynamics) · SVG |
+| Tooling | Maven · Bun · Cloudflare Workers · Tailwind · shadcn/ui |
 
 </td>
-  </tr>
+</tr>
 </table>
----
 
-## 🧠 Knowledge
+### ⚙️ [Slipstream](https://github.com/Icharu/slipstream) — CI/CD Pipeline Events Dashboard
 
-### Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white)
-![JPA / Hibernate](https://img.shields.io/badge/JPA_/_Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
+> Real-time pipeline observability: webhook → signature check → Kafka → Redis + Postgres → live SSE dashboard, with DORA metrics computed on top.
 
-### Frontend
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TanStack](https://img.shields.io/badge/TanStack-FF4154?style=for-the-badge&logo=react-query&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+- 🔐 **HMAC-SHA256 / token signature validation** — constant-time, fails closed
+- 🔀 **Normalizes GitHub + GitLab webhooks** into a single `CiEvent` schema
+- 📨 **Kafka** producer (`acks=all`, idempotent, partitioned by `repo:branch`) with Redis `SETNX` dedup and a dead-letter topic after 3 retries
+- 📡 **Server-Sent Events** broadcast — 15s heartbeat, 30-min emitter timeout
+- 📊 **DORA metrics** — deploy frequency, lead time, change failure rate, MTTR; snapshotted every 15 min
+- 🚦 **Per-IP token-bucket rate limiter** on webhook endpoints
+- ✅ Unit tests on both normalizers, signature validation and DORA math + a **Testcontainers** integration test
 
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+`Java 17` · `Spring Boot 3` · `Kafka` · `Redis` · `PostgreSQL` · `Docker`
 
----
+### 🧠 [Retrieval-Augmented Generation](https://github.com/Icharu/retrieval-augmented-generation) — Local RAG Assistant
+
+> A fully local retrieval-augmented generation stack — no external API calls, no data leaving the machine.
+
+- 🗂️ Document ingestion → embedding → vector retrieval → grounded answers
+- 🔁 **SSE token streaming** for responsive output
+- 🖥️ Runs entirely offline on local models
+
+`Ollama` · `Llama` · `AnythingLLM` · `Python`
 
 ## 🔬 Current Focus
 
-> Building data management systems for ecological and biodiversity research at the **Reserva Biológica do Gurupi**, northeastern Brazil.
+- 🌿 **Ecological data systems** — data integrity, observation provenance, geospatial modeling
+- 🗺️ **Spatial data science** — PostGIS, sampling design, geostatistics
+- 🎓 **Scientific research at UEMA** — signal processing, applied AI, biodiversity informatics
+- 🧪 **Graph-based scientific visualization** — see the LAPS researcher constellation above
 
-- 🌿 Ecological data systems with a focus on **data integrity** and **observation provenance**
-- 🎓 Scientific research at **UEMA** — signal processing, applied AI, biodiversity informatics
-- 🌐 Full-stack web development with **Java + Spring Boot + TypeScript** (Angular and React/TanStack)
-- 🧪 Interested in **graph-based scientific visualization** — see the LAPS researcher constellation above
+## 🧠 Tech
 
----
+**Backend**
 
-## 📊 Status
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/JPA_/_Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=Icharu&theme=dark&background=0d1117&border=30363d&ring=22c55e&fire=22c55e&currStreakLabel=22c55e&hide_border=true" alt="streak" />
-  </a>
-</p>
+**Frontend**
 
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Icharu&show_icons=true&theme=github_dark&hide_border=true&icon_color=22c55e&title_color=22c55e&count_private=true" alt="stats" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Icharu&layout=compact&theme=github_dark&hide_border=true&title_color=22c55e&langs_count=8" alt="languages" />
-  </a>
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TanStack](https://img.shields.io/badge/TanStack-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-<p align="center">
-  <a href="https://github.com/Icharu">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Icharu&theme=github-compact&hide_border=true&color=22c55e&line=22c55e&point=ffffff&area=true" alt="contributions" />
-  </a>
-</p>
+**Data & Infrastructure**
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Icharu&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8" alt="trophies" />
-  </a>
-</p>
-
----
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ## 🗣️ Languages
 
-![Portuguese](https://img.shields.io/badge/Portuguese-Native-009C3B?style=for-the-badge&logo=googletranslate&logoColor=white)
-![English](https://img.shields.io/badge/English-Fluent-012169?style=for-the-badge&logo=googletranslate&logoColor=white)
-![French](https://img.shields.io/badge/French-Fluent-002395?style=for-the-badge&logo=googletranslate&logoColor=white)
+![Portuguese](https://img.shields.io/badge/Português-Native-009C3B?style=for-the-badge&logoColor=white)
+![English](https://img.shields.io/badge/English-C2-012169?style=for-the-badge&logoColor=white)
+![French](https://img.shields.io/badge/Français-B2-002395?style=for-the-badge&logoColor=white)
 
----
+## 📊 Stats
 
-## 🛠️ Workflow
+<div align="center">
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Icharu&show_icons=true&theme=github_dark&hide_border=true&icon_color=22c55e&title_color=22c55e&count_private=true" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Icharu&layout=compact&theme=github_dark&hide_border=true&title_color=22c55e&langs_count=8" alt="languages" />
 
----
+<img src="https://streak-stats.demolab.com?user=Icharu&theme=dark&background=0d1117&ring=22c55e&fire=22c55e&currStreakLabel=22c55e&hide_border=true" alt="streak" />
 
-## 🌐 Social — Network
+</div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Icharu)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/icarodejesus/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aliveicarus/)
+<div align="center">
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=22c55e&height=2&section=footer" width="100%" alt="" />
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,2,30&height=110&section=footer" alt="footer" />
-</p>
+<sub>Open to research collaborations, internships, and developer roles.</sub>
 
-
----
+</div>
