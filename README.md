@@ -1,12 +1,10 @@
 <div align="center">
 
-<!-- Swap this for your dithered hedge GIF once uploaded:
-     <img src="assets/hedge.gif" width="100%" alt="" /> -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=22c55e&height=4&section=header" width="100%" alt="" />
-
-# Ícaro de Jesus
-
-**Computer Engineering** &nbsp;•&nbsp; **Scientific Researcher @ UEMA**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.gif" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.gif" />
+  <img src="assets/banner-light.gif" width="100%" alt="Ícaro de Jesus — Researcher · Ecological Data Systems" />
+</picture>
 
 <sub>📍 São José de Ribamar — Maranhão, Brasil</sub>
 
@@ -28,8 +26,6 @@
 &nbsp;
 <img src="https://img.shields.io/github/followers/Icharu?label=Followers&style=flat-square&color=22c55e&labelColor=0d1117" alt="followers" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=22c55e&height=2&section=footer" width="100%" alt="" />
-
 </div>
 
 ## 👋 Introduction
@@ -39,6 +35,8 @@ I'm a **Computer Engineering student** and **scientific researcher at UEMA** (Un
 My focus is the unglamorous half of research software: **data integrity, observation provenance, and systems that stay correct as datasets grow.** Most of my work lands on ecological and biodiversity data — including contributions to platforms supporting the **Reserva Biológica do Gurupi**, the only biological reserve in northeastern Brazil.
 
 I build across the stack, but I'm happiest in the backend and the database layer, where the guarantees live.
+
+<div align="center"><img src="assets/divider.gif" width="100%" alt="" /></div>
 
 ## 🚀 Projects
 
@@ -99,6 +97,8 @@ I build across the stack, but I'm happiest in the backend and the database layer
 
 `Ollama` · `Llama` · `AnythingLLM` · `Python`
 
+<div align="center"><img src="assets/divider.gif" width="100%" alt="" /></div>
+
 ## 🔬 Current Focus
 
 - 🌿 **Ecological data systems** — data integrity, observation provenance, geospatial modeling
@@ -157,7 +157,7 @@ I build across the stack, but I'm happiest in the backend and the database layer
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=22c55e&height=2&section=footer" width="100%" alt="" />
+<img src="assets/divider.gif" width="100%" alt="" />
 
 <sub>Open to research collaborations, internships, and developer roles.</sub>
 
