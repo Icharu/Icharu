@@ -32,18 +32,26 @@ spatial statistics.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,py,r,ts,react,docker,git,linux&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpostgres%2Cpy%2Cr%2Cts%2Creact%2Cdocker%2Cgit%2Clinux&theme=dark">
     <img src="https://skillicons.dev/icons?i=java,spring,postgres,py,r,ts,react,docker,git,linux&theme=light" alt="Java, Spring, PostgreSQL, Python, R, TypeScript, React, Docker, Git, Linux">
   </picture>
 </p>
 
+### How I work
+
+- **Principles:** transparency, feasibility and verifiability. Every claim should point to
+  something a reader can check. People, not models, decide a project's direction.
+- **Standards:** Darwin Core for biodiversity records · TSBF protocol for soil fauna sampling ·
+  OWASP API Security Top 10 for backend reviews · Semantic Versioning and Zenodo DOIs for releases
+- **Methods:** versioned schema migrations · architecture decision records · automated tests
+  before deploys
+
 ### Languages
 
-| | Language | Level |
-|:---:|---|---|
-| <img src="https://flagcdn.com/24x18/us.png" width="24" height="18" alt="United States flag"> | English | C2 · preferred language |
-| <img src="https://flagcdn.com/24x18/br.png" width="24" height="18" alt="Brazil flag"> | Português | Native |
-| <img src="https://flagcdn.com/24x18/fr.png" width="24" height="18" alt="France flag"> | Français | B2 |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="languages-dark.webp">
+  <img src="languages-light.webp" width="100%" alt="English: C2, preferred language. Português: native. Français: B2.">
+</picture>
 
 ### Activity
 
